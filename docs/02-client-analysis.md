@@ -32,3 +32,30 @@ My approach was to separate the stages that had worked from the final result tha
 This attempt was partially successful: the setup and traffic observation worked, but the complete handshake was not established. I learned to evaluate the packet evidence rather than rely only on terminal status messages.
 
 Source: Week 6 – Chapter 4, Attacking a Client, revised lab report (2026). See the [successful encryption exercise](03-wpa2-security-assessment.md).
+
+
+## Screenshot evidence
+
+### Figure 1. Access point configuration
+
+![Access point configuration](../screenshots/client/client-01.png)
+
+### Figure 2. Windows client connection status
+
+![Windows client connection status](../screenshots/client/client-02.png)
+
+### Figure 3. Kali adapter recognition
+
+![Kali adapter recognition](../screenshots/client/client-03.png)
+
+### Figure 4. Monitor mode verification
+
+![Monitor mode verification](../screenshots/client/client-04.png)
+
+### Figure 5. Wireless scan and station observations
+
+![Wireless scan and station observations](../screenshots/client/client-05.png)
+
+### Figure 6. Partial handshake-related traffic in Wireshark
+
+![Partial handshake-related traffic in Wireshark](../screenshots/client/client-06.png)
