@@ -28,3 +28,30 @@ The main lesson was to distinguish the activity of a security testing tool from 
 - Monitor unusual wireless management traffic and investigate unexpected disconnects.
 
 Source: Lab 7 – Attacking the WLAN Infrastructure (2026).
+
+
+## Screenshot evidence
+
+### Figure 1. Router administration status
+
+![Router administration status](../screenshots/infrastructure/infrastructure-01.png)
+
+### Figure 2. Wireless scan results
+
+![Wireless scan results](../screenshots/infrastructure/infrastructure-02.png)
+
+### Figure 3. Controlled management-frame test output
+
+![Controlled management-frame test output](../screenshots/infrastructure/infrastructure-03.png)
+
+### Figure 4. Capture status
+
+![Capture status](../screenshots/infrastructure/infrastructure-04.png)
+
+### Figure 5. Management frames observed in Wireshark
+
+![Management frames observed in Wireshark](../screenshots/infrastructure/infrastructure-05.png)
+
+### Figure 6. Additional controlled test output
+
+![Additional controlled test output](../screenshots/infrastructure/infrastructure-06.png)
