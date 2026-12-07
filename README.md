@@ -42,8 +42,18 @@ The incomplete capture and successful capture were separate exercises. The later
 - Compared password-testing and precomputation tool outputs.
 - Examined wireless management frames and administrative security risks.
 
-All active testing was performed against my authorized academic lab network. Original screenshots are maintained separately until they are added to this repository.
+All active testing was performed against my authorized academic lab network. The repository includes 21 original lab screenshots, organized by exercise and embedded in the corresponding technical documents.
 
 ## References
 
 See [references](references.md) for the course textbook and documentation resources.
+
+## Screenshot evidence
+
+The [client analysis](docs/02-client-analysis.md), [WPA2 assessment](docs/03-wpa2-security-assessment.md) and [infrastructure assessment](docs/04-infrastructure-assessment.md) include numbered figures from the original lab reports.
+
+### Successful WPA2 handshake
+
+![EAPOL exchange in Wireshark](screenshots/wpa2/wpa2-06.png)
+
+Figure: EAPOL exchange documented in the completed WLAN encryption lab.
